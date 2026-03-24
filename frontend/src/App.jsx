@@ -117,8 +117,8 @@ const backendLibraries = [
             krito
           </h1>
           <p className="text-xl md:text-3xl text-gray-700 max-w-4xl mx-auto font-light leading-relaxed">
-            Full-Stack Project Generator • Zero Configuration • Production Ready
-          </p>
+          Hey Guys Kese Hen Aap Sab Log
+            </p>
           <div className="mt-12 flex flex-wrap justify-center gap-6">
             <div className="bg-gray-100 backdrop-blur-sm rounded-full px-8 py-3 text-sm font-semibold border border-gray-200 hover:border-[#19aa95]/50 transition-all duration-300 hover:shadow-lg hover:shadow-[#19aa95]/10">
               <Atom className="inline h-4 w-4 mr-2 text-black" />
